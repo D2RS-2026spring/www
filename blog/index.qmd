@@ -1,0 +1,15 @@
+---
+title: "📝 博客"
+toc: false
+listing:
+  contents: posts
+  sort: "date desc"
+  type: default
+  categories: true
+  sort-ui: false
+  filter-ui: false
+  fields: [date, title, description, categories, reading-time]
+page-layout: full
+---
+
+欢迎来到我的博客！这里记录着我的学习笔记、生活感悟和专业思考。

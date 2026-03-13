@@ -1,0 +1,75 @@
+---
+title: "欢迎来到我的个人主页 🌿"
+toc: false
+---
+
+```{=html}
+<div class="hero-section">
+  <div class="hero-avatar">
+    <div class="avatar-placeholder">
+      <span>王</span>
+    </div>
+  </div>
+  <div class="hero-text">
+    <h1 class="hero-name">王 嘉 仪</h1>
+    <p class="hero-subtitle">🎓 华中农业大学 · 环境工程专业</p>
+    <p class="hero-desc">热爱生活，认真学习，积极向上的理工科学生</p>
+    <div class="hero-badges">
+      <span class="badge badge-green">🌱 环境工程</span>
+      <span class="badge badge-blue">💻 计算机二级</span>
+      <span class="badge badge-orange">🗣️ 普通话二乙</span>
+      <span class="badge badge-purple">🔤 英语四/六级</span>
+    </div>
+  </div>
+</div>
+```
+
+---
+
+## 🙋 自我介绍
+
+你好！我是 **王嘉仪**，就读于 **华中农业大学** 环境工程专业，出生于 2003 年 8 月。
+
+我热爱自己的专业，对环境保护和可持续发展充满热情。在学习之余，我也在探索新技术——这个网站就是我学习 **Quarto** 的成果之一！
+
+> 🌟 **"保护环境，从我做起"** —— 这是我学习环境工程的初心
+
+---
+
+## 🚀 快速导航
+
+```{=html}
+<div class="nav-cards">
+  <a href="about.html" class="nav-card">
+    <div class="nav-card-icon">👩</div>
+    <div class="nav-card-title">关于我</div>
+    <div class="nav-card-desc">个人简历、技能展示和个人经历</div>
+  </a>
+  <a href="quarto-notes.html" class="nav-card">
+    <div class="nav-card-icon">📚</div>
+    <div class="nav-card-title">Quarto 学习</div>
+    <div class="nav-card-desc">记录我学习 Quarto 的笔记与心得</div>
+  </a>
+  <a href="blog/index.html" class="nav-card">
+    <div class="nav-card-icon">📝</div>
+    <div class="nav-card-title">博客</div>
+    <div class="nav-card-desc">分享生活感悟与学习思考</div>
+  </a>
+</div>
+```
+
+---
+
+## 📬 联系我
+
+| 方式 | 信息 |
+|------|------|
+| 📧 邮箱 | [tudou816226\@163.com](mailto:tudou816226@163.com) |
+| 📱 电话 | 19310036080 |
+| 🏫 学校 | 华中农业大学 |
+
+---
+
+::: {.callout-tip title="这个网站是怎么建的？"}
+本网站使用 [Quarto](https://quarto.org/) 构建，这是一个基于 Pandoc 的开源科学出版系统，支持 Markdown、R、Python 等多种格式。想了解更多，请访问 [📚 Quarto 学习](quarto-notes.qmd) 页面！
+:::

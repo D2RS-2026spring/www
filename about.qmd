@@ -1,0 +1,166 @@
+---
+title: "关于我"
+toc: true
+toc-title: "本页导航"
+---
+
+```{=html}
+<div class="profile-header">
+  <div class="profile-avatar-large">
+    <span>王嘉仪</span>
+  </div>
+  <div class="profile-intro">
+    <h2>王 嘉 仪</h2>
+    <p>🎓 华中农业大学 · 环境工程专业</p>
+    <p>📍 中国</p>
+  </div>
+</div>
+```
+
+## 📋 基本信息
+
+::: {.info-grid}
+::: {.info-item}
+**👤 姓名**  
+王嘉仪
+:::
+::: {.info-item}
+**🌏 民族**  
+汉族
+:::
+::: {.info-item}
+**🎂 出生年月**  
+2003年8月16日
+:::
+::: {.info-item}
+**🏛️ 政治面貌**  
+共青团员
+:::
+::: {.info-item}
+**📱 电话**  
+19310036080
+:::
+::: {.info-item}
+**📧 邮箱**  
+[tudou816226@163.com](mailto:tudou816226@163.com)
+:::
+:::
+
+---
+
+## 🎓 教育背景
+
+```{=html}
+<div class="timeline">
+  <div class="timeline-item">
+    <div class="timeline-dot"></div>
+    <div class="timeline-content">
+      <div class="timeline-date">在读</div>
+      <h3 class="timeline-title">华中农业大学</h3>
+      <p class="timeline-subtitle">环境工程专业</p>
+      <p>就读于华中农业大学环境工程专业，系统学习环境科学、污水处理、大气污染防治等专业知识，掌握环境工程设计与实践技能。</p>
+    </div>
+  </div>
+</div>
+```
+
+---
+
+## 🛠️ 专业技能
+
+### 语言能力
+
+::: {.skill-section}
+
+**🔤 英语**
+
+通过大学英语四/六级考试（CET-4/6），具有良好的听说读写能力，能够流畅阅读英语专业文献及书籍。
+
+```{=html}
+<div class="skill-bar-container">
+  <div class="skill-label">英语综合能力（CET-6）</div>
+  <div class="skill-bar"><div class="skill-fill" style="width: 75%;">75%</div></div>
+</div>
+```
+
+**🗣️ 普通话**
+
+普通话水平测试二级乙等，能够流利、规范地使用普通话进行交流。
+
+```{=html}
+<div class="skill-bar-container">
+  <div class="skill-label">普通话（二级乙等）</div>
+  <div class="skill-bar"><div class="skill-fill skill-fill-orange" style="width: 80%;">80%</div></div>
+</div>
+```
+
+:::
+
+### 计算机技能
+
+::: {.skill-section}
+
+**💻 Office 办公软件**
+
+通过全国计算机二级考试，熟练运用 Word、Excel、PowerPoint 等 Office 相关软件，能够高效处理文档、数据分析和演示制作。
+
+```{=html}
+<div class="skill-bar-container">
+  <div class="skill-label">Microsoft Office（计算机二级）</div>
+  <div class="skill-bar"><div class="skill-fill skill-fill-blue" style="width: 85%;">85%</div></div>
+</div>
+```
+
+**📐 AutoCAD 制图**
+
+熟练使用 AutoCAD 制图软件，能够绘制环境工程相关的平面图、施工图和设计图纸。
+
+```{=html}
+<div class="skill-bar-container">
+  <div class="skill-label">AutoCAD 制图</div>
+  <div class="skill-bar"><div class="skill-fill skill-fill-green" style="width: 80%;">80%</div></div>
+</div>
+```
+
+:::
+
+---
+
+## 🏆 证书 & 荣誉
+
+```{=html}
+<div class="cert-grid">
+  <div class="cert-card">
+    <div class="cert-icon">🔤</div>
+    <div class="cert-name">大学英语四级</div>
+    <div class="cert-org">CET-4 · 教育部考试中心</div>
+  </div>
+  <div class="cert-card">
+    <div class="cert-icon">🔤</div>
+    <div class="cert-name">大学英语六级</div>
+    <div class="cert-org">CET-6 · 教育部考试中心</div>
+  </div>
+  <div class="cert-card">
+    <div class="cert-icon">💻</div>
+    <div class="cert-name">全国计算机二级</div>
+    <div class="cert-org">教育部教育考试院</div>
+  </div>
+  <div class="cert-card">
+    <div class="cert-icon">🗣️</div>
+    <div class="cert-name">普通话水平二级乙等</div>
+    <div class="cert-org">国家语言文字工作委员会</div>
+  </div>
+</div>
+```
+
+---
+
+## 💌 联系我
+
+如果你想与我交流学习、合作或者仅仅是打个招呼，欢迎通过以下方式联系我！
+
+::: {.callout-note title="联系方式"}
+- 📧 **邮箱：** [tudou816226@163.com](mailto:tudou816226@163.com)
+- 📱 **电话：** 19310036080
+- 🏫 **学校：** 华中农业大学
+:::

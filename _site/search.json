@@ -1,0 +1,177 @@
+[
+  {
+    "objectID": "quarto-notes.html",
+    "href": "quarto-notes.html",
+    "title": "📚 Quarto 学习笔记",
+    "section": "",
+    "text": "Note关于本页\n\n\n\n这是我学习 Quarto 的笔记记录。Quarto 是构建这个网站所使用的工具，通过边学边做，我将所学内容整理在这里，既方便自己回顾，也希望对同样在学习 Quarto 的同学有所帮助。"
+  },
+  {
+    "objectID": "quarto-notes.html#一quarto-是什么",
+    "href": "quarto-notes.html#一quarto-是什么",
+    "title": "📚 Quarto 学习笔记",
+    "section": "一、Quarto 是什么？",
+    "text": "一、Quarto 是什么？\nQuarto 是一个基于 Pandoc 的开源科学出版系统，由 Posit（原 RStudio）公司开发。它允许你用简单的 Markdown 语法编写文档，然后生成：\n\n🌐 网站（Website）\n📄 PDF 文档\n📊 幻灯片（Reveal.js）\n📖 书籍（Book）\n📓 交互式报告\n\nQuarto 支持在文档中嵌入 R、Python、Julia 等语言的代码，非常适合数据科学和学术写作。"
+  },
+  {
+    "objectID": "quarto-notes.html#二基础-markdown-语法",
+    "href": "quarto-notes.html#二基础-markdown-语法",
+    "title": "📚 Quarto 学习笔记",
+    "section": "二、基础 Markdown 语法",
+    "text": "二、基础 Markdown 语法\n\n2.1 标题\n# 一级标题\n## 二级标题\n### 三级标题\n#### 四级标题\n\n\n2.2 文字格式\n\n\n\n效果\n语法\n\n\n\n\n粗体\n**文字**\n\n\n斜体\n*文字*\n\n\n删除线\n~~文字~~\n\n\n代码\n`代码`\n\n\n链接\n[文字](网址)\n\n\n\n\n\n2.3 列表\n无序列表：\n- 第一项\n- 第二项\n  - 子项目\n  - 子项目\n有序列表：\n1. 第一步\n2. 第二步\n3. 第三步\n\n\n2.4 引用块\n&gt; 这是一段引用内容\n&gt; 可以多行\n效果： &gt; 这是一段引用内容，用于强调重要信息。"
+  },
+  {
+    "objectID": "quarto-notes.html#三quarto-特有功能",
+    "href": "quarto-notes.html#三quarto-特有功能",
+    "title": "📚 Quarto 学习笔记",
+    "section": "三、Quarto 特有功能",
+    "text": "三、Quarto 特有功能\n\n3.1 YAML 文件头\n每个 .qmd 文件以 YAML 文件头开始，用于设置文档属性：\n---\ntitle: \"文档标题\"\nauthor: \"作者姓名\"\ndate: \"2024-01-01\"\ntoc: true          # 是否显示目录\ntoc-title: \"目录\"  # 目录标题\n---\n\n\n3.2 Callout 提示块\nQuarto 提供了美观的提示块，共有 5 种类型：\n\n\n\n\n\n\nNoteNote 提示\n\n\n\n这是 note 类型，用于一般性提示。\n语法：::: {.callout-note}\n\n\n\n\n\n\n\n\nTipTip 小技巧\n\n\n\n这是 tip 类型，用于分享技巧。\n语法：::: {.callout-tip}\n\n\n\n\n\n\n\n\nImportantImportant 重要\n\n\n\n这是 important 类型，用于重要信息。\n语法：::: {.callout-important}\n\n\n\n\n\n\n\n\nWarningWarning 警告\n\n\n\n这是 warning 类型，用于警告信息。\n语法：::: {.callout-warning}\n\n\n\n\n\n\n\n\nCautionCaution 注意\n\n\n\n这是 caution 类型，用于注意事项。\n语法：::: {.callout-caution}\n\n\n\n\n3.3 Tabset 选项卡\n使用 ::: {.panel-tabset} 可以创建多个选项卡：\n\n选项卡 A选项卡 B选项卡 C\n\n\n这是选项卡 A 的内容。Tabset 非常适合展示不同分类的内容。\n\n\n这是选项卡 B 的内容。点击上方的标签可以切换。\n\n\n这是选项卡 C 的内容。可以添加任意多个标签。\n\n\n\n语法如下：\n::: {.panel-tabset}\n\n## 选项卡 A\nA 的内容\n\n## 选项卡 B\nB 的内容\n\n:::\n\n\n3.4 列布局\n使用 layout-ncol 可以创建多列布局：\n\n\n\n左侧内容\n\n\n这里是左列的文字内容，可以放文字、图片等。\n\n\n\n\n右侧内容\n\n\n这里是右列的文字内容，两列会并排显示。\n\n\n\n语法：\n::: {layout-ncol=2}\n左侧内容\n\n右侧内容\n:::\n\n\n3.5 代码块\n```python\n# Python 代码示例\nname = \"王嘉仪\"\nprint(f\"你好，{name}！\")\n```\n效果：\n# Python 代码示例\nname = \"王嘉仪\"\nprint(f\"你好，{name}！\")"
+  },
+  {
+    "objectID": "quarto-notes.html#四网站配置_quarto.yml",
+    "href": "quarto-notes.html#四网站配置_quarto.yml",
+    "title": "📚 Quarto 学习笔记",
+    "section": "四、网站配置（_quarto.yml）",
+    "text": "四、网站配置（_quarto.yml）\n_quarto.yml 是整个 Quarto 网站的核心配置文件：\nproject:\n  type: website        # 项目类型为网站\n\nwebsite:\n  title: \"网站标题\"\n  navbar:              # 顶部导航栏\n    left:\n      - href: index.qmd\n        text: 首页\n      - href: about.qmd\n        text: 关于\n\nformat:\n  html:\n    theme: cosmo       # 主题（cosmo、flatly、darkly 等）\n    css: styles.css    # 自定义 CSS\n    toc: true          # 全局开启目录\n\n可用主题\nQuarto 内置了来自 Bootstrap 的多种主题：\n\n\n\n主题名\n风格\n\n\n\n\ncosmo\n现代、扁平\n\n\nflatly\n扁平、清爽\n\n\njournal\n杂志风格\n\n\ndarkly\n暗色主题\n\n\nsolar\n太阳能深色\n\n\nsandstone\n沙石质感"
+  },
+  {
+    "objectID": "quarto-notes.html#五常用快捷操作",
+    "href": "quarto-notes.html#五常用快捷操作",
+    "title": "📚 Quarto 学习笔记",
+    "section": "五、常用快捷操作",
+    "text": "五、常用快捷操作\n\n\n\n操作\n命令\n\n\n\n\n预览网站\nquarto preview\n\n\n构建网站\nquarto render\n\n\n发布到 GitHub Pages\nquarto publish gh-pages\n\n\n新建项目\nquarto create project website"
+  },
+  {
+    "objectID": "quarto-notes.html#六学习资源推荐",
+    "href": "quarto-notes.html#六学习资源推荐",
+    "title": "📚 Quarto 学习笔记",
+    "section": "六、学习资源推荐",
+    "text": "六、学习资源推荐\n\n📖 Quarto 官方文档 —— 最权威的参考\n🎬 Quarto 入门视频 —— 官方入门教程\n💬 Quarto 社区论坛 —— 遇到问题可以在此求助\n🇨🇳 统计之都 Quarto 专题 —— 中文社区资源\n\n\n\n\n\n\n\nTip学习建议 💡\n\n\n\n学习 Quarto 最好的方式就是动手实践！\n建议你： 1. 先把这个网站跑起来，看看效果 2. 尝试修改 index.qmd 里的文字 3. 新建一篇博客文章 4. 逐步探索更多高级功能\n边做边学，学以致用！ 🚀"
+  },
+  {
+    "objectID": "blog/posts/first-post.html",
+    "href": "blog/posts/first-post.html",
+    "title": "我的第一篇博客：开始用 Quarto 建站啦！🎉",
+    "section": "",
+    "text": "今天是一个特别的日子——我用 Quarto 建好了自己的第一个个人网站！\n其实在此之前，我从来没有想过自己会亲手建一个网站。作为一个环境工程专业的学生，代码对我来说一直是个”别人的事”。直到接触了 Quarto，才发现原来建网站可以这么简单！"
+  },
+  {
+    "objectID": "blog/posts/first-post.html#缘起",
+    "href": "blog/posts/first-post.html#缘起",
+    "title": "我的第一篇博客：开始用 Quarto 建站啦！🎉",
+    "section": "",
+    "text": "今天是一个特别的日子——我用 Quarto 建好了自己的第一个个人网站！\n其实在此之前，我从来没有想过自己会亲手建一个网站。作为一个环境工程专业的学生，代码对我来说一直是个”别人的事”。直到接触了 Quarto，才发现原来建网站可以这么简单！"
+  },
+  {
+    "objectID": "blog/posts/first-post.html#quarto-到底是什么",
+    "href": "blog/posts/first-post.html#quarto-到底是什么",
+    "title": "我的第一篇博客：开始用 Quarto 建站啦！🎉",
+    "section": "Quarto 到底是什么？",
+    "text": "Quarto 到底是什么？\n简单来说，Quarto 就是一个”写文章就能生成网站”的工具。\n你只需要： 1. 用 Markdown 写内容（就像写记事本一样） 2. 运行一个命令 3. 网站就出来了！\n不需要懂 HTML，不需要懂 CSS（当然，懂了会更好），不需要懂服务器配置。\n\n对于我这种”技术小白”来说，真的是太友好了！"
+  },
+  {
+    "objectID": "blog/posts/first-post.html#搭建过程",
+    "href": "blog/posts/first-post.html#搭建过程",
+    "title": "我的第一篇博客：开始用 Quarto 建站啦！🎉",
+    "section": "搭建过程",
+    "text": "搭建过程\n整个建站过程出乎意料地顺利。主要步骤是：\n第一步： 安装 Quarto（官网下载安装包，一键安装）\n第二步： 创建项目（在终端输入一行命令）\n第三步： 编写内容（这就是我现在做的事！）\n第四步： 预览网站（quarto preview，浏览器里实时看效果）"
+  },
+  {
+    "objectID": "blog/posts/first-post.html#我学到了什么",
+    "href": "blog/posts/first-post.html#我学到了什么",
+    "title": "我的第一篇博客：开始用 Quarto 建站啦！🎉",
+    "section": "我学到了什么？",
+    "text": "我学到了什么？\n通过建这个网站，我意外学到了好多东西：\n\n技术方面收获方面\n\n\n\nMarkdown 基本语法\nYAML 配置文件的格式\n基本的 CSS 样式修改\n命令行的简单操作\n\n\n\n\n完成一件事的成就感 🎉\n把学习过程记录下来的习惯\n分享知识的勇气"
+  },
+  {
+    "objectID": "blog/posts/first-post.html#接下来的计划",
+    "href": "blog/posts/first-post.html#接下来的计划",
+    "title": "我的第一篇博客：开始用 Quarto 建站啦！🎉",
+    "section": "接下来的计划",
+    "text": "接下来的计划\n这个网站会一直更新下去。我计划：\n\n记录更多 Quarto 学习笔记\n分享环境工程专业的学习心得\n写一些关于 AutoCAD 制图的技巧\n记录大学生活的点点滴滴"
+  },
+  {
+    "objectID": "blog/posts/first-post.html#写在最后",
+    "href": "blog/posts/first-post.html#写在最后",
+    "title": "我的第一篇博客：开始用 Quarto 建站啦！🎉",
+    "section": "写在最后",
+    "text": "写在最后\n如果你也想建自己的网站，强烈推荐试试 Quarto！\n这个网站不只是一个展示自己的地方，更是一个记录成长的地方。就像环境保护一样——每一个小小的行动，都在慢慢改变世界。😊\n\n作者：王嘉仪 | 华中农业大学 环境工程"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "关于我",
+    "section": "",
+    "text": "王嘉仪\n  \n  \n    \n    🎓 华中农业大学 · 环境工程专业\n    📍 中国"
+  },
+  {
+    "objectID": "about.html#基本信息",
+    "href": "about.html#基本信息",
+    "title": "关于我",
+    "section": "📋 基本信息",
+    "text": "📋 基本信息\n\n\n👤 姓名\n王嘉仪\n\n\n🌏 民族\n汉族\n\n\n🎂 出生年月\n2003年8月16日\n\n\n🏛️ 政治面貌\n共青团员\n\n\n📱 电话\n19310036080\n\n\n📧 邮箱\ntudou816226@163.com"
+  },
+  {
+    "objectID": "about.html#教育背景",
+    "href": "about.html#教育背景",
+    "title": "关于我",
+    "section": "🎓 教育背景",
+    "text": "🎓 教育背景\n\n  \n    \n    \n      在读\n      华中农业大学\n      环境工程专业\n      就读于华中农业大学环境工程专业，系统学习环境科学、污水处理、大气污染防治等专业知识，掌握环境工程设计与实践技能。"
+  },
+  {
+    "objectID": "about.html#专业技能",
+    "href": "about.html#专业技能",
+    "title": "关于我",
+    "section": "🛠️ 专业技能",
+    "text": "🛠️ 专业技能\n\n语言能力\n\n🔤 英语\n通过大学英语四/六级考试（CET-4/6），具有良好的听说读写能力，能够流畅阅读英语专业文献及书籍。\n\n  英语综合能力（CET-6）\n  75%\n\n🗣️ 普通话\n普通话水平测试二级乙等，能够流利、规范地使用普通话进行交流。\n\n  普通话（二级乙等）\n  80%\n\n\n\n\n计算机技能\n\n💻 Office 办公软件\n通过全国计算机二级考试，熟练运用 Word、Excel、PowerPoint 等 Office 相关软件，能够高效处理文档、数据分析和演示制作。\n\n  Microsoft Office（计算机二级）\n  85%\n\n📐 AutoCAD 制图\n熟练使用 AutoCAD 制图软件，能够绘制环境工程相关的平面图、施工图和设计图纸。\n\n  AutoCAD 制图\n  80%"
+  },
+  {
+    "objectID": "about.html#证书-荣誉",
+    "href": "about.html#证书-荣誉",
+    "title": "关于我",
+    "section": "🏆 证书 & 荣誉",
+    "text": "🏆 证书 & 荣誉\n\n  \n    🔤\n    大学英语四级\n    CET-4 · 教育部考试中心\n  \n  \n    🔤\n    大学英语六级\n    CET-6 · 教育部考试中心\n  \n  \n    💻\n    全国计算机二级\n    教育部教育考试院\n  \n  \n    🗣️\n    普通话水平二级乙等\n    国家语言文字工作委员会"
+  },
+  {
+    "objectID": "about.html#联系我",
+    "href": "about.html#联系我",
+    "title": "关于我",
+    "section": "💌 联系我",
+    "text": "💌 联系我\n如果你想与我交流学习、合作或者仅仅是打个招呼，欢迎通过以下方式联系我！\n\n\n\n\n\n\nNote联系方式\n\n\n\n\n📧 邮箱： tudou816226@163.com\n📱 电话： 19310036080\n🏫 学校： 华中农业大学"
+  },
+  {
+    "objectID": "blog/index.html",
+    "href": "blog/index.html",
+    "title": "📝 博客",
+    "section": "",
+    "text": "欢迎来到我的博客！这里记录着我的学习笔记、生活感悟和专业思考。\n\n\n\n\n\n\n\n\n\n我的第一篇博客：开始用 Quarto 建站啦！🎉\n\n\n\n生活\n\nQuarto\n\n技术\n\n\n\n记录我使用 Quarto 搭建个人网站的心路历程，以及对这段经历的感想。\n\n\n\n\n\nMar 13, 2026\n\n1 min\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "欢迎来到我的个人主页 🌿",
+    "section": "",
+    "text": "王\n    \n  \n  \n    \n    🎓 华中农业大学 · 环境工程专业\n    热爱生活，认真学习，积极向上的理工科学生\n    \n      🌱 环境工程\n      💻 计算机二级\n      🗣️ 普通话二乙\n      🔤 英语四/六级"
+  },
+  {
+    "objectID": "index.html#自我介绍",
+    "href": "index.html#自我介绍",
+    "title": "欢迎来到我的个人主页 🌿",
+    "section": "🙋 自我介绍",
+    "text": "🙋 自我介绍\n你好！我是 王嘉仪，就读于 华中农业大学 环境工程专业，出生于 2003 年 8 月。\n我热爱自己的专业，对环境保护和可持续发展充满热情。在学习之余，我也在探索新技术——这个网站就是我学习 Quarto 的成果之一！\n\n🌟 “保护环境，从我做起” —— 这是我学习环境工程的初心"
+  },
+  {
+    "objectID": "index.html#快速导航",
+    "href": "index.html#快速导航",
+    "title": "欢迎来到我的个人主页 🌿",
+    "section": "🚀 快速导航",
+    "text": "🚀 快速导航\n\n  \n    👩\n    关于我\n    个人简历、技能展示和个人经历\n  \n  \n    📚\n    Quarto 学习\n    记录我学习 Quarto 的笔记与心得\n  \n  \n    📝\n    博客\n    分享生活感悟与学习思考"
+  },
+  {
+    "objectID": "index.html#联系我",
+    "href": "index.html#联系我",
+    "title": "欢迎来到我的个人主页 🌿",
+    "section": "📬 联系我",
+    "text": "📬 联系我\n\n\n\n方式\n信息\n\n\n\n\n📧 邮箱\ntudou816226@163.com\n\n\n📱 电话\n19310036080\n\n\n🏫 学校\n华中农业大学\n\n\n\n\n\n\n\n\n\n\nTip这个网站是怎么建的？\n\n\n\n本网站使用 Quarto 构建，这是一个基于 Pandoc 的开源科学出版系统，支持 Markdown、R、Python 等多种格式。想了解更多，请访问 📚 Quarto 学习 页面！"
+  }
+]

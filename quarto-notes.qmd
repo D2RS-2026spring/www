@@ -1,0 +1,264 @@
+---
+title: "📚 Quarto 学习笔记"
+toc: true
+toc-title: "学习目录"
+toc-depth: 3
+---
+
+::: {.callout-note title="关于本页"}
+这是我学习 Quarto 的笔记记录。Quarto 是构建这个网站所使用的工具，通过边学边做，我将所学内容整理在这里，既方便自己回顾，也希望对同样在学习 Quarto 的同学有所帮助。
+:::
+
+## 一、Quarto 是什么？
+
+[Quarto](https://quarto.org/) 是一个基于 **Pandoc** 的开源科学出版系统，由 Posit（原 RStudio）公司开发。它允许你用简单的 Markdown 语法编写文档，然后生成：
+
+- 🌐 **网站**（Website）
+- 📄 **PDF 文档**
+- 📊 **幻灯片**（Reveal.js）
+- 📖 **书籍**（Book）
+- 📓 **交互式报告**
+
+Quarto 支持在文档中嵌入 **R**、**Python**、**Julia** 等语言的代码，非常适合数据科学和学术写作。
+
+---
+
+## 二、基础 Markdown 语法
+
+### 2.1 标题
+
+```markdown
+# 一级标题
+## 二级标题
+### 三级标题
+#### 四级标题
+```
+
+### 2.2 文字格式
+
+| 效果 | 语法 |
+|------|------|
+| **粗体** | `**文字**` |
+| *斜体* | `*文字*` |
+| ~~删除线~~ | `~~文字~~` |
+| `代码` | `` `代码` `` |
+| [链接](https://quarto.org) | `[文字](网址)` |
+
+### 2.3 列表
+
+**无序列表：**
+```markdown
+- 第一项
+- 第二项
+  - 子项目
+  - 子项目
+```
+
+**有序列表：**
+```markdown
+1. 第一步
+2. 第二步
+3. 第三步
+```
+
+### 2.4 引用块
+
+```markdown
+> 这是一段引用内容
+> 可以多行
+```
+
+效果：
+> 这是一段引用内容，用于强调重要信息。
+
+---
+
+## 三、Quarto 特有功能
+
+### 3.1 YAML 文件头
+
+每个 `.qmd` 文件以 YAML 文件头开始，用于设置文档属性：
+
+```yaml
+---
+title: "文档标题"
+author: "作者姓名"
+date: "2024-01-01"
+toc: true          # 是否显示目录
+toc-title: "目录"  # 目录标题
+---
+```
+
+### 3.2 Callout 提示块
+
+Quarto 提供了美观的提示块，共有 5 种类型：
+
+::: {.callout-note title="Note 提示"}
+这是 **note** 类型，用于一般性提示。  
+语法：`::: {.callout-note}`
+:::
+
+::: {.callout-tip title="Tip 小技巧"}
+这是 **tip** 类型，用于分享技巧。  
+语法：`::: {.callout-tip}`
+:::
+
+::: {.callout-important title="Important 重要"}
+这是 **important** 类型，用于重要信息。  
+语法：`::: {.callout-important}`
+:::
+
+::: {.callout-warning title="Warning 警告"}
+这是 **warning** 类型，用于警告信息。  
+语法：`::: {.callout-warning}`
+:::
+
+::: {.callout-caution title="Caution 注意"}
+这是 **caution** 类型，用于注意事项。  
+语法：`::: {.callout-caution}`
+:::
+
+### 3.3 Tabset 选项卡
+
+使用 `::: {.panel-tabset}` 可以创建多个选项卡：
+
+::: {.panel-tabset}
+
+## 选项卡 A
+
+这是选项卡 A 的内容。Tabset 非常适合展示不同分类的内容。
+
+## 选项卡 B
+
+这是选项卡 B 的内容。点击上方的标签可以切换。
+
+## 选项卡 C
+
+这是选项卡 C 的内容。可以添加任意多个标签。
+
+:::
+
+**语法如下：**
+```markdown
+::: {.panel-tabset}
+
+## 选项卡 A
+A 的内容
+
+## 选项卡 B
+B 的内容
+
+:::
+```
+
+### 3.4 列布局
+
+使用 `layout-ncol` 可以创建多列布局：
+
+::: {layout-ncol=2}
+**左侧内容**
+
+这里是左列的文字内容，可以放文字、图片等。
+
+**右侧内容**
+
+这里是右列的文字内容，两列会并排显示。
+:::
+
+**语法：**
+```markdown
+::: {layout-ncol=2}
+左侧内容
+
+右侧内容
+:::
+```
+
+### 3.5 代码块
+
+````markdown
+```python
+# Python 代码示例
+name = "王嘉仪"
+print(f"你好，{name}！")
+```
+````
+
+效果：
+
+```python
+# Python 代码示例
+name = "王嘉仪"
+print(f"你好，{name}！")
+```
+
+---
+
+## 四、网站配置（_quarto.yml）
+
+`_quarto.yml` 是整个 Quarto 网站的核心配置文件：
+
+```yaml
+project:
+  type: website        # 项目类型为网站
+
+website:
+  title: "网站标题"
+  navbar:              # 顶部导航栏
+    left:
+      - href: index.qmd
+        text: 首页
+      - href: about.qmd
+        text: 关于
+
+format:
+  html:
+    theme: cosmo       # 主题（cosmo、flatly、darkly 等）
+    css: styles.css    # 自定义 CSS
+    toc: true          # 全局开启目录
+```
+
+### 可用主题
+
+Quarto 内置了来自 Bootstrap 的多种主题：
+
+| 主题名 | 风格 |
+|--------|------|
+| `cosmo` | 现代、扁平 |
+| `flatly` | 扁平、清爽 |
+| `journal` | 杂志风格 |
+| `darkly` | 暗色主题 |
+| `solar` | 太阳能深色 |
+| `sandstone` | 沙石质感 |
+
+---
+
+## 五、常用快捷操作
+
+| 操作 | 命令 |
+|------|------|
+| 预览网站 | `quarto preview` |
+| 构建网站 | `quarto render` |
+| 发布到 GitHub Pages | `quarto publish gh-pages` |
+| 新建项目 | `quarto create project website` |
+
+---
+
+## 六、学习资源推荐
+
+- 📖 [Quarto 官方文档](https://quarto.org/docs/guide/) —— 最权威的参考
+- 🎬 [Quarto 入门视频](https://quarto.org/docs/get-started/) —— 官方入门教程
+- 💬 [Quarto 社区论坛](https://github.com/quarto-dev/quarto-cli/discussions) —— 遇到问题可以在此求助
+- 🇨🇳 [统计之都 Quarto 专题](https://cosx.org/) —— 中文社区资源
+
+::: {.callout-tip title="学习建议 💡"}
+学习 Quarto 最好的方式就是**动手实践**！  
+
+建议你：
+1. 先把这个网站跑起来，看看效果
+2. 尝试修改 `index.qmd` 里的文字
+3. 新建一篇博客文章
+4. 逐步探索更多高级功能
+
+**边做边学，学以致用！** 🚀
+:::
